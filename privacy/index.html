@@ -22,69 +22,75 @@ h3{font-size:1.1rem;margin-top:1.6rem}
 <section id="uk" lang="uk">
 <h2>Політика конфіденційності</h2>
 <p><strong>Дата набрання чинності:</strong> 27 листопада 2026 р.</p>
-<p>Analizo ("застосунок") допомагає зберігати й розуміти ваші власні результати аналізів. Приватність є основою продукту.</p>
-<h3>1. Ми не збираємо ваші дані</h3>
-<p>Розробник не збирає, не отримує, не зберігає, не продає й не передає жодних персональних даних. У застосунку немає облікових записів, а розробник не має серверів, з якими спілкується застосунок.</p>
+<p>Analizo (“застосунок”) допомагає зберігати й розуміти ваші власні результати аналізів. Приватність є основою продукту.</p>
+<h3>1. Ми не збираємо ваших даних</h3>
+<p>Ваші профілі, бланки, результати й файли ніколи не потрапляють до розробника. Розробник не має серверів, з якими спілкується застосунок, і в застосунку немає облікових записів. Єдині персональні дані, які розробник може отримати, — те, що ви самі надішлете на контактну адресу (розділ 12).</p>
 <h3>2. Обробка відбувається на вашому пристрої</h3>
 <p>Фото, PDF та зображення, які ви додаєте, читаються розпізнаванням тексту, що працює повністю на вашому пристрої. Файли й розпізнані результати нікуди не надсилаються для обробки.</p>
 <h3>3. Без аналітики, реклами та трекерів</h3>
-<p>У застосунку немає реклами, аналітики, відстеження чи звітів про збої, а також стороннього коду, що збирає дані для розробника. Розробник не отримує ні статистики використання, ні звітів про збої. На Android застосунок запитує дозвіл INTERNET лише для необов'язкової синхронізації (розділ 5) і для покупок через Google Play; інакше мережа не використовується.</p>
+<p>У застосунку немає реклами, аналітики, відстеження чи звітів про збої; розробник не отримує ні статистики використання, ні звітів про збої. Власний код застосунку використовує мережу лише для необов’язкової синхронізації (розділ 5). Покупки працюють через Google Play Billing Library (Android) або App Store (iOS), а вхід у Google для Drive — через сервіси Google. Ці компоненти обмінюються даними з Google чи Apple, щоб виконати свою функцію; на це поширюються їхні політики конфіденційності (наприклад, https://policies.google.com/privacy).</p>
 <h3>4. Локальне зберігання</h3>
-<p>Ваші профілі, бланки й результати зберігаються в приватному сховищі застосунку на вашому пристрої. Вони видаляються, коли ви видаляєте дані в застосунку, очищаєте його сховище або видаляєте застосунок. Експорт (CSV) створюється лише на ваш запит і потрапляє туди, куди ви його збережете чи надішлете.</p>
-<h3>5. Необов'язкова синхронізація</h3>
-<p>Синхронізація необов'язкова й вимкнена, доки ви її не ввімкнете. Коли вона ввімкнена, ваші дані однакові на ваших пристроях через ваш власний хмарний обліковий запис: Google Drive (Android і iOS) або iCloud (iOS). Застосунок вивантажує записи (профілі, бланки, результати) та прикріплені файли в окрему приватну область цього облікового запису, доступну лише застосунку. Перш ніж щось залишить пристрій, воно шифрується на пристрої ключем, отриманим із парольної фрази, яку знаєте лише ви. Розробник не має доступу до вашого хмарного облікового запису й не може прочитати дані; якщо ви забудете парольну фразу, відновити її неможливо. На це сховище поширюються умови й політика конфіденційності вашого постачальника хмари. Вимкнення синхронізації зупиняє вивантаження; дані, що вже є у вашій хмарі, залишаються там, доки ви самі їх не видалите.</p>
+<p>Ваші профілі, бланки й результати зберігаються в приватному сховищі застосунку на вашому пристрої. Частина полів (назви лабораторій, текст референсів) додатково зашифрована ключем із захищеного сховища ключів пристрою. Це сховище не входить до резервних копій Android, тож без синхронізації дані не перейдуть на новий телефон. Тимчасові фото з камери видаляються одразу після зчитування. Дані видаляються, коли ви видаляєте їх у застосунку, очищаєте його сховище або видаляєте застосунок. Експорт (CSV) створюється лише на ваш запит і потрапляє туди, куди ви його збережете чи надішлете.</p>
+<h3>5. Необов’язкова синхронізація</h3>
+<p>Синхронізація необов’язкова й вимкнена, доки ви її не ввімкнете. Коли вона ввімкнена, ваші дані однакові на ваших пристроях через ваш власний хмарний обліковий запис: Google Drive (Android і iOS) або iCloud (iOS). Застосунок вивантажує записи (профілі, бланки, результати) та прикріплені файли в окрему приватну область цього облікового запису. Перш ніж щось залишить пристрій, воно шифрується на пристрої ключем, отриманим із парольної фрази, яку знаєте лише ви; якщо ви забудете парольну фразу, відновити її неможливо. Постачальник хмари бачить лише зашифровані файли та їхні технічні дані (назви, розміри, час), але не вміст. Для Google Drive застосунок запитує лише дозвіл «drive.appdata» — приховану папку, якою користується тільки Analizo, без доступу до інших ваших файлів. Email вашого облікового запису Google зберігається лише на пристрої, щоб показати, який акаунт підключено. Дані облікового запису Google використовуються тільки для синхронізації й ніколи не продаються, не використовуються для реклами й нікому не передаються. Розробник не має доступу до вашого хмарного облікового запису й не може прочитати дані. На це сховище поширюються умови й політика конфіденційності вашого постачальника хмари. Вимикаючи синхронізацію, можна одразу видалити копію в хмарі; інакше вона залишається, доки ви не видалите її в налаштуваннях свого хмарного облікового запису (у Google Drive: Налаштування → Керувати застосунками → Analizo → Видалити приховані дані застосунку).</p>
 <h3>6. Дозволи</h3>
 <ul>
-<li>Камера: щоб сфотографувати бланк аналізів. Фото обробляється на пристрої.</li>
+<li>Камера: щоб сфотографувати бланк аналізів. На Android застосунок просить системну камеру зробити фото й не має власного дозволу на камеру. Фото обробляється на пристрої.</li>
 <li>Фотобібліотека / файли: щоб ви могли обрати зображення чи PDF. Застосунок отримує лише те, що ви обрали.</li>
-<li>Інтернет (Android): лише для необов'язкової синхронізації та покупок через Google Play.</li>
+<li>Інтернет (Android): лише для необов’язкової синхронізації та покупок через Google Play.</li>
 <li>Обліковий запис Google (лише якщо ви обрали синхронізацію через Google Drive): щоб застосунок міг користуватися своєю приватною папкою у вашому Drive. Доступу до інших ваших файлів на Drive немає.</li>
+<li>Біометрія (необов’язкове блокування застосунку): відбиток чи обличчя перевіряє система, застосунок отримує лише результат «так / ні». PIN, якщо ви його задали, зберігається лише як односторонній хеш.</li>
+<li>Покупки (Google Play Billing / App Store): щоб пропонувати необов’язкові донати й підписку.</li>
 </ul>
 <h3>7. Покупки та донати</h3>
-<p>Необов'язкові донати й необов'язкова підписка підтримувача обробляються повністю Apple (App Store) або Google (Google Play). Розробник не отримує ваших платіжних даних чи персональних даних. Застосунок зберігає на пристрої лише локальний статус підтримувача, щоб показати позначку. Покупки нічого не відкривають і нічого не обмежують у застосунку.</p>
+<p>Необов’язкові донати й необов’язкова підписка підтримувача обробляються повністю Apple (App Store) або Google (Google Play) за їхніми умовами й політиками конфіденційності. Розробник не отримує ваших платіжних даних. На пристрої застосунок зберігає лише статус підтримувача, його рівень і дати, а також ідентифікатори покупок (токени), щоб кожну покупку враховувати один раз. Покупки нічого не відкривають і нічого не обмежують у застосунку.</p>
 <h3>8. Діти</h3>
-<p>Застосунок не призначений для дітей до 13 років і свідомо не збирає даних ні від кого.</p>
+<p>Застосунок не призначений для дітей до 13 років і свідомо не збирає даних ні від кого. Ви можете вести профілі членів родини, зокрема дітей; ці профілі залишаються на вашому пристрої (і у вашій хмарі, якщо ввімкнено синхронізацію).</p>
 <h3>9. Видалення даних</h3>
-<p>Оскільки дані є на вашому пристрої (а якщо ви ввімкнете синхронізацію, то й у вашому хмарному обліковому записі), ви керуєте ними самі: видаляйте записи чи профілі в застосунку, очищайте дані застосунку або видаліть його; синхронізовані дані видаляйте у своєму хмарному обліковому записі. У розробника немає нічого, що можна було б видалити на запит.</p>
+<p>Оскільки дані є на вашому пристрої (а якщо ви ввімкнете синхронізацію, то й у вашому хмарному обліковому записі), ви керуєте ними самі: видаляйте записи чи профілі в застосунку, очищайте дані застосунку або видаліть його. Синхронізовані дані видаліть опцією «Також видалити копію в хмарі» під час вимкнення синхронізації або у своєму хмарному обліковому записі (розділ 5). Листи, які ви надіслали розробнику, видаляються на ваш запит.</p>
 <h3>10. Не медична порада</h3>
 <p>Застосунок не є медичним виробом і не надає медичних порад. Обговорюйте результати з лікарем.</p>
 <h3>11. Зміни</h3>
 <p>Якщо політику буде змінено, оновлену версію буде опубліковано з новою датою набрання чинності.</p>
-<h3>12. Контакт</h3>
+<h3>12. Розробник і контакт</h3>
+<p>Розробник (володілець персональних даних): ФОП Гарагуля Тетяна Геннадіївна, Україна. Якщо ви напишете нам, ваша адреса й лист використовуються лише для відповіді (законний інтерес) і видаляються протягом 12 місяців або раніше на ваш запит. Ви маєте право на доступ до цих даних, їх виправлення й видалення, а також право на скаргу до органу захисту даних (в Україні — Уповноважений Верховної Ради України з прав людини; у ЄС — ваш національний орган).</p>
 <p><a href="mailto:analizo.app.dev@gmail.com">analizo.app.dev@gmail.com</a></p>
 </section>
 <section id="en" lang="en">
 <h2>Privacy Policy</h2>
 <p><strong>Effective date:</strong> November 27, 2026</p>
-<p>Analizo ("the app") helps you keep and understand your own lab results. Your privacy is the core of the product.</p>
+<p>Analizo (“the app”) helps you keep and understand your own lab results. Your privacy is the core of the product.</p>
 <h3>1. We do not collect your data</h3>
-<p>The developer does not collect, receive, store, sell or share any personal data. The app has no user accounts and the developer operates no servers that the app talks to.</p>
+<p>Your profiles, reports, results and files never reach the developer. The developer operates no servers that the app talks to, and the app has no user accounts. The only personal data the developer may receive is what you send by email to the contact address (section 12).</p>
 <h3>2. Processing happens on your device</h3>
 <p>Photos, PDFs and images you add are read by text recognition that runs entirely on your device. Files and recognised results are not uploaded anywhere for processing.</p>
 <h3>3. No analytics, ads or trackers</h3>
-<p>The app contains no advertising, analytics, tracking or crash-reporting software and no third-party code that collects data for the developer. The developer receives no usage statistics or crash reports. On Android the app requests the INTERNET permission only for the optional sync (section 5) and for purchases handled by Google Play; the app uses the network for nothing else.</p>
+<p>The app contains no advertising, analytics, tracking or crash-reporting software, and the developer receives no usage statistics or crash reports. The app’s own code uses the network only for the optional sync (section 5). Purchases use the Google Play Billing Library (Android) or the App Store (iOS), and Google sign-in for Drive uses Google services. These components communicate with Google or Apple to perform their function, and their privacy policies apply to that (for example, https://policies.google.com/privacy).</p>
 <h3>4. Local storage</h3>
-<p>Your profiles, reports and results are stored in the app's private storage on your device. They are removed when you delete the data in the app, clear the app's storage, or uninstall it. Exports (CSV) are created only when you ask, and go where you choose to save or share them.</p>
+<p>Your profiles, reports and results are stored in the app’s private storage on your device. Some fields (lab names, reference text) are additionally encrypted with a key kept in the device’s secure key store. This storage is not included in Android device backups, so without sync your data does not move to a new phone. Temporary camera photos are deleted right after they are read. The data is removed when you delete it in the app, clear the app’s storage, or uninstall it. Exports (CSV) are created only when you ask, and go where you choose to save or share them.</p>
 <h3>5. Optional sync</h3>
-<p>Sync is optional and off until you turn it on. When on, it keeps your data the same on your own devices through your own cloud account: Google Drive (Android and iOS) or iCloud (iOS). The app uploads your records (profiles, reports, results) and attached files to a private, app-only area of that account. Before anything leaves the device, it is encrypted on the device with a key derived from a passphrase that only you know. The developer has no access to your cloud account and cannot read the data; if you forget the passphrase it cannot be recovered. Your cloud provider's own terms and privacy policy apply to that storage. Turning sync off stops uploads; data already in your cloud account stays there until you delete it there.</p>
+<p>Sync is optional and off until you turn it on. When on, it keeps your data the same on your own devices through your own cloud account: Google Drive (Android and iOS) or iCloud (iOS). The app uploads your records (profiles, reports, results) and attached files to a private, app-only area of that account. Before anything leaves the device, it is encrypted on the device with a key derived from a passphrase that only you know; if you forget the passphrase it cannot be recovered. Your cloud provider sees only encrypted files and their technical details (names, sizes, times), not their contents. For Google Drive the app requests only the “drive.appdata” permission: a hidden folder that only Analizo can use, with no access to your other files. The app keeps your Google account email on the device only to show which account is connected. Google user data is used only to provide sync and is never sold, used for advertising or shared with anyone. The developer has no access to your cloud account and cannot read the data. Your cloud provider’s own terms and privacy policy apply to that storage. When you turn sync off you can choose to delete the copy in the cloud; otherwise it stays until you delete it in your cloud account settings (in Google Drive: Settings → Manage apps → Analizo → Delete hidden app data).</p>
 <h3>6. Permissions</h3>
 <ul>
-<li>Camera: to photograph a lab report. The photo is processed on the device.</li>
+<li>Camera: to photograph a lab report. On Android the app asks the system camera app to take the photo and holds no camera permission of its own. The photo is processed on the device.</li>
 <li>Photo library / files: to let you pick an image or PDF that you choose. The app accesses only what you select.</li>
 <li>Internet (Android): only for the optional sync and for purchases through Google Play.</li>
 <li>Google account (only if you choose Google Drive sync): lets the app use its private app-only folder in your Drive. The app has no access to your other Drive files.</li>
+<li>Biometrics (optional app lock): your fingerprint or face is checked by the system; the app receives only a yes / no result. A PIN, if you set one, is stored only as a one-way hash.</li>
+<li>Purchases (Google Play Billing / App Store): to offer optional donations and the subscription.</li>
 </ul>
 <h3>7. Purchases and donations</h3>
-<p>Optional donations and the optional supporter subscription are processed entirely by Apple (App Store) or Google (Google Play). The developer receives no payment details or personal data from you. The app keeps only a local supporter status on your device to show a badge. Nothing in the app is unlocked or limited by purchases.</p>
+<p>Optional donations and the optional supporter subscription are processed entirely by Apple (App Store) or Google (Google Play) under their own terms and privacy policies. The developer receives no payment details. On the device the app keeps only your supporter status, its tier and dates, and purchase identifiers (tokens) so each purchase is counted once. Nothing in the app is unlocked or limited by purchases.</p>
 <h3>8. Children</h3>
-<p>The app is not directed to children under 13 and does not knowingly collect data from anyone.</p>
+<p>The app is not directed to children under 13 and does not knowingly collect data from anyone. You may keep profiles for family members, including children; these profiles stay on your device (and in your own cloud if you turn on sync).</p>
 <h3>9. Deleting your data</h3>
-<p>Because the data is on your device (and, if you turn sync on, in your own cloud account), you control it: delete items or profiles in the app, clear app data, or uninstall; remove synced data in your cloud account. The developer holds nothing that could be deleted on request.</p>
+<p>Because the data is on your device (and, if you turn sync on, in your own cloud account), you control it: delete items or profiles in the app, clear app data, or uninstall. Remove synced data with “Also delete the copy in the cloud” when turning sync off, or in your cloud account (section 5). Emails you send to the developer are deleted on request.</p>
 <h3>10. Not medical advice</h3>
 <p>The app is not a medical device and does not provide medical advice. Consult a doctor about your results.</p>
 <h3>11. Changes</h3>
 <p>If this policy changes, the updated version will be published with a new effective date.</p>
-<h3>12. Contact</h3>
+<h3>12. Developer and contact</h3>
+<p>Developer (data controller): sole proprietor Tetiana Harahulia (FOP Harahulia Tetiana Hennadiivna), Ukraine. If you email us, your address and message are used only to reply (legitimate interest) and are deleted within 12 months, or sooner on request. You have the right to access, correct and delete that data and to complain to a data protection authority (in Ukraine, the Ukrainian Parliament Commissioner for Human Rights; in the EU, your national authority).</p>
 <p><a href="mailto:analizo.app.dev@gmail.com">analizo.app.dev@gmail.com</a></p>
 </section>
 </body>
